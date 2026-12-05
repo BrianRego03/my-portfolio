@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f5f1">
-<meta name="description" content="Kirian Luna — Systems Engineer">
-<title>Kirian Luna — Systems Engineer</title>
+<meta name="description" content="Brian Rego - Building Solutions">
+<title>Brian Rego — Software developer</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -169,6 +169,10 @@ a:focus-visible {
     background: var(--bg);
 }
 
+#home{
+    padding-top: 25px;
+}
+
 .hero-grid {
     display: grid;
     grid-template-columns: 1.5fr .5fr;
@@ -176,14 +180,15 @@ a:focus-visible {
     align-items: end;
 }
 
-.hero-intro {
+.hero .hero-intro {
     color: var(--accent);
     margin-bottom: 27px;
+    font-size: 20px;
 }
 
 .hero h1 {
     font-family: var(--display);
-    font-size: clamp(55px, 8.3vw, 104px);
+    font-size: clamp(55px, 8.3vw, 74px);
     font-weight: 700;
     line-height: .98;
     letter-spacing: -7px;
@@ -1041,6 +1046,8 @@ body {
     .stack-item {
         font-size: 14px;
     }
+
+
 }
 </style>
 </head>
@@ -1106,19 +1113,19 @@ body {
 <script type="application/json" id="portfolioData">
 {
     "personal": {
-        "name": "Kirian Luna",
-        "firstName": "Kirian",
-        "lastName": "Luna",
-        "initials": "KL",
-        "title": "Systems Engineer",
-        "location": "Limón, Costa Rica",
-        "email": "kirianluna.u@gmail.com",
+        "name": "Brian Dominic Rego",
+        "firstName": "Brian",
+        "lastName": "Rego",
+        "initials": "BR",
+        "title": "Software Developer",
+        "location": "Bengaluru, IN",
+        "email": "briandominicrego@gmail.com",
         "experience": "2+ Years",
-        "timezone": "Costa Rica",
-        "description": "I'm a Systems Engineer from Limón, Costa Rica, focused on building modern digital products that solve real problems and create value for users and businesses. I combine engineering, design, and user experience to create scalable, performant, intuitive, and thoughtfully crafted solutions. My approach goes beyond writing code: I understand the problem, design effective solutions, and turn ideas into functional, reliable, and purposeful digital products.",
-        "linkedin": "https://www.linkedin.com/in/kirianluna",
-        "github": "https://github.com/kirianL",
-        "cv": "CV_KirianLuna_EN.pdf",
+        "timezone": "India",
+        "description": "I'm a Software Developer from Bengaluru, India, focused on building scalable backend systems, AI-powered enterprise solutions, and full-stack applications that solve real business problems. My work spans Spring Boot microservices, RAG and multi-agent AI pipelines, ERP automation, and modern web interfaces.",
+        "linkedin": "https://www.linkedin.com/in/brian-dominic-rego-81454b345",
+        "github": "https://github.com/BrianRego03",
+        "cv": "#",
         "copyright": "2026"
     },
 
@@ -1133,73 +1140,65 @@ body {
 
     "about": {
         "paragraphs": [
-            "I'm a Systems Engineer from Limón, Costa Rica. I focus on building digital products that solve real problems, combining engineering, design and user experience.",
-            "My work spans web application development, backend systems, databases and modern frontend technologies. I enjoy understanding a problem from the ground up and finding a practical way to solve it."
+            "I'm a Software Developer based in Bengaluru, India, with a Bachelor of Engineering in Electronics & Communication from Ramaiah Institute of Technology.",
+            "My work focuses on developing enterprise ERP modules, AI microservices, RAG pipelines, and full-stack web applications using Java, Spring Boot, Python, FastAPI, and React."
         ],
         "details": [
-            {"label":"Location","value":"Limón, Costa Rica"},
-            {"label":"Focus","value":"Software Engineering"},
-            {"label":"Interests","value":"Technology, Design, Development"},
-            {"label":"Education","value":"Systems Engineering"}
+            {"label":"Location","value":"Bengaluru, IN"},
+            {"label":"Focus","value":"Software Development & AI"},
+            {"label":"Interests","value":"Backend Systems, AI Agents, Web Development"},
+            {"label":"Education","value":"B.E. in Electronics & Communication"}
         ]
     },
 
     "experience": [
         {
-            "date":"Jan. 2026 – Present",
-            "role":"Systems Engineer",
-            "company":"Ultimate Media Productions",
-            "description":"Designed and delivered custom digital solutions for clients, leading projects from requirements gathering to deployment. Built web applications, automated business workflows, and integrated third-party APIs.",
-            "technologies":["Next.js","TypeScript","React","Node.js","PostgreSQL","Docker"]
+            "date": "Mar 2026 – Present",
+            "role": "Software Developer",
+            "company": "e-Centric Consultancy Services",
+            "description": "Worked directly with clients to gather requirements and deliver tailored solutions for Tuhund ERP. Built a Spring Boot RAG microservice powered by vector search and multi-agent pipelines, improving chatbot accuracy by 65%. Developed a FastAPI document-extraction service that reduced manual data entry by 40%, alongside automated email-routing agents and an ERP-integrated e-commerce builder for seamless 24/7 ordering.",
+            "technologies": ["Java", "Spring Boot", "FastAPI", "RAG", "AI Agents", "Tuhund ERP"]
         },
         {
-            "date":"Oct. 2025 – Feb. 2026",
-            "role":"Full-Stack Developer",
-            "company":"WebMasterCR",
-            "description":"Developed frontend and backend features for web applications, including user interfaces, REST APIs and application performance improvements.",
-            "technologies":["React","TypeScript","Node.js","REST APIs","Tailwind CSS"]
+            "date": "Mar 2025 – Feb 2026",
+            "role": "Junior Software Developer",
+            "company": "e-Centric Consultancy Services",
+            "description": "Engineered a Spring Boot production-planning module featuring phase-wise scheduling, wastage tracking, and real-time manufacturing dashboards. Built a Spring AI MCP server that enabled natural-language workflow execution, an automated customs-auditing service for Bills of Entry, and Java REST APIs powering an Ionic mobile app. Designed and maintained end-to-end CI/CD pipelines using Docker, Nginx, and GitHub Actions.",
+            "technologies": ["Spring Boot", "Spring AI", "Java", "Docker", "Nginx", "GitHub Actions", "Ionic"]
         },
         {
-            "date":"Jan. 2026 – Apr. 2026",
-            "role":"Professional Internship",
-            "company":"Liceo Experimental Bilingüe de Pococí",
-            "description":"Designed and implemented a full-stack academic management system, centralizing student administration, enrollment, attendance, grades and reporting.",
-            "technologies":["Next.js","React","TypeScript","PostgreSQL","Prisma","JWT"]
+            "date": "Jan 2025 – Feb 2025",
+            "role": "Front End Developer Intern",
+            "company": "e-Centric Consultancy Services",
+            "description": "Created an interactive Machine Schematic Labeling module using JavaScript, JSP, and MySQL with drag-and-drop functionality and Excel data imports. Developed a Java-based document generation engine that populated HTML templates with live ERP data to produce quotations, invoices, and purchase orders.",
+            "technologies": ["JavaScript", "JSP", "Java", "HTML/CSS", "MySQL"]
         }
     ],
 
     "projects": [
         {
-            "name":"Puerto Limón",
+            "name":"RAG AI System for Book Recommendations",
             "category":"Personal",
-            "description":"A digital experience celebrating the identity of the Costa Rican Caribbean.",
-            "technologies":"Web Development",
+            "description":"Built an agentic, multi-model RAG pipeline orchestrating vector similarity search, conversational memory, and multiple LLMs, ingesting HTML review data via JSoup into PGVector with Nomic embeddings.",
+            "technologies":"Spring AI, PGVector, Ollama, JSoup",
             "website":"",
-            "github":""
+            "github":"https://github.com/BrianRego03/book-review-rag"
         },
         {
-            "name":"Brisas del Rio",
+            "name":"New Music Friday",
             "category":"Personal",
-            "description":"Web platform development for the Brisas del Rio residential project.",
-            "technologies":"Web Development",
+            "description":"Built a Spring Boot application allowing users to subscribe to favorite artists for weekly Friday release updates, featuring JWT authentication, structured third-party API logging, and scheduled cron jobs.",
+            "technologies":"Java, Spring Boot, Hibernate, PostgreSQL, Maven",
             "website":"",
-            "github":""
+            "github":"https://github.com/BrianRego03/new-music-friday"
         },
         {
-            "name":"Young Legends",
+            "name":"Nimbus Watch",
             "category":"Personal",
-            "description":"Digital platform for an urban art collective.",
-            "technologies":"Web Development",
+            "description":"Built a full-stack laundry planning app with secure REST APIs, JWT authentication via HTTP-only cookies, Redis caching, and a React frontend using Context API for state and session management.",
+            "technologies":"Node.js, React, Redis, Express.js",
             "website":"",
-            "github":""
-        },
-        {
-            "name":"UMP Music",
-            "category":"Personal",
-            "description":"Website and digital experience for UMP Music.",
-            "technologies":"Web Development",
-            "website":"",
-            "github":""
+            "github":"https://github.com/BrianRego03/nimbusWatch"
         }
     ],
 
@@ -1207,56 +1206,70 @@ body {
         {
             "number":"01",
             "title":"Languages",
-            "items":["TypeScript","JavaScript","Python","HTML5","CSS3","SQL","PHP","C#","Java"]
+            "items":["Java","JavaScript","Python","SQL","HTML/CSS"]
         },
         {
             "number":"02",
-            "title":"Frontend",
-            "items":["React","Next.js","Astro","TanStack","Tailwind CSS","shadcn/ui","Radix UI","Redux","Zustand"]
+            "title":"Frameworks & Libraries",
+            "items":["Spring Boot","Spring Data JPA","Hibernate","FastAPI","SQLAlchemy","Pydantic","React","Node.js"]
         },
         {
             "number":"03",
-            "title":"Backend & Database",
-            "items":["Node.js","Bun","PostgreSQL","MongoDB","Redis","Firebase","Supabase","Prisma","Drizzle"]
+            "title":"Databases",
+            "items":["PostgreSQL","MySQL","Redis","PGVector","PostGIS"]
         },
         {
             "number":"04",
-            "title":"Design & Tools",
-            "items":["Figma","Photoshop","Illustrator","Docker","Git"]
+            "title":"Tools",
+            "items":["Git","GitHub","Maven","Postman"]
         }
     ],
 
     "articles": [
         {
-            "date":"June 13, 2026",
-            "category":"Culture / Design",
-            "title":"Digitalizing a Cultural Identity: The Challenge of Doing Justice to Limón on a Website",
-            "description":"Exploring how to represent the cultural richness of Limón through an interactive web platform.",
-            "url":""
+            "date": "October 4, 2026",
+            "category": "Product Release / AI",
+            "title": "Tuhund User App – AI-Powered Data Entry (Release 2.0.396474)",
+            "description": "Introducing AI-powered document scanning in the Tuhund User App to automate contact creation from visiting cards, multi-bill expense claims, and vendor purchase invoices with automatic master data extraction.",
+            "url": "https://www.tuhund.com/forum/profile/ZRsMUv/brian---dominic-rego"
+        },
+        {
+            "date": "July 31, 2025",
+            "category": "ERP / Customization",
+            "title": "Customising PDF Templates in Tuhund for Perfect Business Documents",
+            "description": "A comprehensive guide to designing dynamic, multi-language HTML/CSS business document templates in Tuhund with custom themes, conditional logic, barcodes, QR codes, and version rollback.",
+            "url": "https://www.tuhund.com/blog/topic/sUOl2z/customising-pdf-templates-in-tuhund-for-perfect-business-documents"
+        },
+        {
+            "date": "June 6, 2025",
+            "category": "Engineering / Visualization",
+            "title": "Graphical Component Maps",
+            "description": "An overview and user manual for Tuhund's interactive Graphical Component Map (GCM) system, enabling coordinate-based plotting, Excel BOM imports, and bi-directional visual inspection of product assemblies.",
+            "url": "https://www.tuhund.com/blog/topic/nJOs8L/graphical-component-maps"
         }
     ],
 
     "contact": [
         {
             "label":"Email",
-            "value":"kirianluna.u@gmail.com",
-            "url":"mailto:kirianluna.u@gmail.com",
+            "value":"briandominicrego@gmail.com",
+            "url":"mailto:briandominicrego@gmail.com",
             "copy":true
         },
         {
             "label":"LinkedIn",
-            "value":"linkedin.com/in/kirianluna",
-            "url":"https://www.linkedin.com/in/kirianluna"
+            "value":"https://linkedin.com",
+            "url":"https://www.linkedin.com/in/brian-dominic-rego-81454b345"
         },
         {
             "label":"GitHub",
-            "value":"github.com/kirianL",
-            "url":"https://github.com/kirianL"
+            "value":"https://github.com",
+            "url":"https://github.com/BrianRego03"
         },
         {
             "label":"Curriculum Vitae",
             "value":"Download CV ↗",
-            "url":"CV_KirianLuna_EN.pdf"
+            "url":"#"
         }
     ]
 }
@@ -1324,7 +1337,7 @@ $("#hero").innerHTML = `
     <div class="container hero-grid">
 
         <div class="reveal">
-            <div class="hero-intro mono">HELLO, I'M ${esc(data.personal.firstName)}</div>
+            <div class="mono hero-intro">HELLO, I'M ${esc(data.personal.firstName)}</div>
 
             <h1>
                 Building<br>
@@ -1337,7 +1350,7 @@ $("#hero").innerHTML = `
             </p>
 
             <div class="hero-buttons">
-                <a href="#projects" class="button">Explore my work ↗</a>
+                <a href="#experience" class="button">Explore my work ↗</a>
                 <a href="${url(data.personal.cv)}" class="text-link">Curriculum Vitae ↗</a>
             </div>
         </div>
